@@ -1,0 +1,14 @@
+/* Recoil Line stage: fixed 1280x720 canvas, scaled to fit the window. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100vh;
+  background: #0a0f18; color: #f2f5fb;
+  font-family: system-ui, sans-serif;
+  display: flex; align-items: center; justify-content: center;
+}
+#stage { width: min(1280px, 100vw); }
+#scene {
+  display: block; width: 100%; height: auto;
+  border-radius: 12px; box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  cursor: pointer; user-select: none;
+}
